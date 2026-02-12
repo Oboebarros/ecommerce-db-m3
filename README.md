@@ -34,4 +34,5 @@ Se implementó una transacción para asegurar que la creación de una orden, su 
 
 
 ## 🔗 6. Repositorio Público en GitHub
-[PEGA AQUÍ EL LINK DE TU REPO CUANDO LO CREES]
+
+## Proyecto finalizado por Leonardo Barros
